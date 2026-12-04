@@ -1,0 +1,6 @@
+{
+  "name": "Fasal Bazar",
+  "description": "Direct farm-to-buyer agricultural marketplace with real-time retailer price comparison, nutrition & health insights, barcode scanner, farm logistics, and Veggie Slash mini-game.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
